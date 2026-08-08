@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Estilos.css">
+    <title>Agencia de Viajes - Inicio</title>
+</head>
+<body>
+
+  
+    <header>
+        <nav>
+            <h2>Mundo Viajero</h2>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="services.html">Servicios</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="pag.7.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  
+    <section class="hero">
+        <div class="contenido">
+            <h1>Descubre el Mundo con Nosotros</h1>
+            <p>Encuentra los mejores destinos para tus próximas vacaciones</p>
+            <button id="btnMensaje">Conoce más</button>
+        </div>
+    </section>
+
+    <main>
+       
+        <section class="informacion">
+            <h2>¿Quiénes somos?</h2>
+            <p>Somos una agencia de viajes apasionada por crear experiencias inolvidables alrededor del mundo.</p>
+            <p>Nuestro objetivo es ayudarte a planear la aventura perfecta utilizando las mejores recomendaciones y guías de viaje.</p>
+        </section>
+
+     <!-- Sección de lugares por visitar con enlaces a sus páginas -->
+        <section class="viajes">
+            <a href="Pag.1.html" class="enlace-tarjeta">
+                <div class="tarjetas">
+                    <img src="./imagenes/1.jpg" alt="Colombia">
+                    <h3>Visita Colombia</h3>
+                    <p>Es un lugar muy hermoso lleno de cultura y paisajes únicos.</p>
+                </div>
+            </a>
+
+            <a href="Pag.2.html" class="enlace-tarjeta">
+                <div class="tarjetas">
+                    <img src="./imagenes/2.jpg" alt="España">
+                    <h3>Visita España</h3>
+                    <p>Disfruta de su historia, arquitectura y su increíble gastronomía.</p>
+                </div>
+            </a>
+
+            <a href="Pag.3.html" class="enlace-tarjeta">
+                <div class="tarjetas">
+                    <img src="./imagenes/3.jpg" alt="Japón">
+                    <h3>Visita Japón</h3>
+                    <p>Una mezcla perfecta entre la modernidad y las tradiciones milenarias.</p>
+                </div>
+            </a>
+
+            <a href="Pag.4.html" class="enlace-tarjeta">
+                <div class="tarjetas">
+                    <img src="./imagenes/4.jpg" alt="Italia">
+                    <h3>Visita Italia</h3>
+                    <p>Recorre sus hermosas calles, canales y ruinas históricas.</p>
+                </div>
+            </a>
+
+            <a href="Pag.5.html" class="enlace-tarjeta">
+                <div class="tarjetas">
+                    <img src="./imagenes/5.jpg" alt="Canadá">
+                    <h3>Visita Canadá</h3>
+                    <p>Ideal para los amantes de la naturaleza, la nieve y los bosques.</p>
+                </div>
+            </a>
+
+            <a href="Pag.6.html" class="enlace-tarjeta">
+                <div class="tarjetas">
+                    <img src="./imagenes/6.jpg" alt="Francia">
+                    <h3>Visita Francia</h3>
+                    <p>El destino romántico por excelencia con monumentos icónicos.</p>
+                </div>
+            </a>
+        </section>
+
+        <!-- Galería de fotos general -->
+        <section class="galeria">
+            <div>
+                <img src="./imagenes/1.jpg" alt="Destino 1">
+            </div>
+            <div>
+                <img src="./imagenes/2.jpg" alt="Destino 2">
+            </div>
+        </section>
+    </main>
+
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <p>Gracias por contactarnos. Estamos listos para ayudarte a planear tu próxima aventura.</p>
+        <p>Teléfono: <strong>5654001182</strong></p>
+        <p>WhatsApp: <strong><a href="https://wa.me/5648169730" target="_blank" rel="noopener">5648169730</a></strong></p>
+        <form id="formulario">
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Escribe tu nombre">
+            <input
+                type="email"
+                id="correo"
+                placeholder="Escribe tu correo">
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <a href="index.html" class="btn-float">Regresar a inicio</a>
+
+    <footer>
+        <p>© 2026 Mundo Viajero. Todos los derechos reservados.</p>
+    </footer>
+
+
+    <script src="Animacion.js"></script>
+    <script src="acciones.js"></script>
+</body>
+</html>
